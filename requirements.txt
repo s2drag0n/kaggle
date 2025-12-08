@@ -1,6 +1,8 @@
+kaggle
 datasets
 transformers
 torch
 scikit-learn
 numpy
 pandas
+hf_xet
